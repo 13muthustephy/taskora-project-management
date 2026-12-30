@@ -1,0 +1,16 @@
+node_modules/
+.env
+.env.*
+!.env.example
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+*.jks
+*.secret
+*.secrets.*
+credentials.json
+service-account*.json
+secrets/
+npm-debug.log*
